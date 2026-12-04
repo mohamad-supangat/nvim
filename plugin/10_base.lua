@@ -29,6 +29,11 @@ vim.opt.expandtab = true
 vim.opt.autoindent = true
 vim.opt.smartindent = true
 
+Config.new_autocmd('FileType', '*', function()
+  vim.opt_local.autoindent = true
+  vim.opt_local.smartindent = true
+end, 'Auto Force enable auto indet')
+
 -- Editing
 vim.opt.formatoptions = 'rqnl1j'
 vim.opt.spelloptions = 'camel'

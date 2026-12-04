@@ -2,3 +2,4 @@
 --
 -- vim.opt.colorcolumn = "120"
 vim.opt.autoindent = true
+vim.o.autoindent = true

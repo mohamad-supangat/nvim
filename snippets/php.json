@@ -720,6 +720,16 @@
     ],
     "prefix": "sekolahku:controller-excel-function"
   },
+  "simlpu:user-log": {
+    "body": [
+      "\\App\\Models\\UserLog::log(",
+      "    module: '${1:}',",
+      "    activity: '${2:}',",
+      "    target: \\$${3:}",
+      ");"
+    ],
+    "prefix": "simlpu:user-log"
+  },
   "tb:s": {
     "body": "\\$table->string('${1:}');",
     "prefix": "tb:s"
