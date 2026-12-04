@@ -124,6 +124,13 @@ require('mini.pick').setup({
 require('mini.surround').setup()
 require('mini.splitjoin').setup()
 require('mini.trailspace').setup()
+require('mini.comment').setup {
+  options = {
+    custom_commentstring = function()
+      return require('ts_context_commentstring').calculate_commentstring() or vim.bo.commentstring
+    end,
+  },
+}
 
 local function get_macro_status()
   local recording_register = vim.fn.reg_recording()

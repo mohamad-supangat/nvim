@@ -5,7 +5,7 @@ require('conform').setup({
     dart = { 'dart_format' },
     lua = { 'stylua' },
     python = { 'blue', 'ruff_fix', 'ruff_format' },
-    php = { 'php_cs_fixer', 'duster', 'lsp' },
+    php = { 'php_cs_fixer', 'duster' },
     blade = { 'blade-formatter', 'duster' },
     javascript = { 'oxfmt' },
     markdown = { 'oxfmt' },
@@ -56,4 +56,4 @@ end
 local keymap = vim.keymap.set
 
 keymap({ 'n', 'x' }, 'fm', format, { noremap = true, silent = true, desc = 'Format' })
-keymap({ 'n', 'x' }, 'fM', format, { noremap = true, silent = true, desc = 'Format' })
+keymap({ 'n', 'x' }, 'fM', vim.lsp.buf.format, { noremap = true, silent = true, desc = 'Format' })

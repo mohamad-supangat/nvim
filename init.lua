@@ -37,6 +37,11 @@ local plugins = {
   { src = 'https://github.com/NeogitOrg/neogit' }, -- magit / git ui alternative to lazygit,
   { src = 'https://github.com/hedyhli/outline.nvim' },
   { src = 'https://github.com/Bekaboo/dropbar.nvim' },
+  { src = 'https://github.com/LongYinStudio/suda.nvim' },
+
+  { src = 'https://github.com/romus204/tree-sitter-manager.nvim' },
+  { src = 'https://github.com/JoosepAlviste/nvim-ts-context-commentstring' },
+  { src = 'https://github.com/windwp/nvim-ts-autotag' },
 }
 
 vim.pack.add(plugins)
