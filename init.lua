@@ -42,6 +42,7 @@ local plugins = {
   { src = 'https://github.com/romus204/tree-sitter-manager.nvim' },
   { src = 'https://github.com/JoosepAlviste/nvim-ts-context-commentstring' },
   { src = 'https://github.com/windwp/nvim-ts-autotag' },
+  { src = 'https://github.com/danymat/neogen' },
 }
 
 vim.pack.add(plugins)
