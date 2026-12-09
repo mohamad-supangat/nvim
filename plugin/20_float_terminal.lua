@@ -79,8 +79,20 @@ function _G.kanban()
   })
   lazygit.toggle()
 end
+
+function _G.posting()
+  local lazygit = require('floatty').setup({
+    cmd = 'posting',
+    window = {
+      width = 1,
+      height = 1,
+    },
+  })
+  lazygit.toggle()
+end
 --
 keymap('n', '<Leader>gi', ':lua lazygit()<CR>')
 keymap('n', '<Leader>do', ':lua lazydocker()<CR>')
 keymap('n', '<Leader>db', ':lua database()<CR>')
 keymap('n', '<Leader>kb', ':lua kanban()<CR>')
+keymap('n', '<Leader>api', ':lua posting()<CR>')
