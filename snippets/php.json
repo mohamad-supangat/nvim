@@ -576,6 +576,10 @@
     ],
     "prefix": "lvroute:group"
   },
+  "middleware:controller": {
+    "body": "new Middleware('permission:${1:}')->only(['${2:}']),",
+    "prefix": "middleware:controller"
+  },
   "sekolahku:controller-action-function": {
     "body": [
       "public function action(Request \\$request)",
