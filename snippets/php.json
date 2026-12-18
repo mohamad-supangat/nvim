@@ -724,6 +724,28 @@
     ],
     "prefix": "sekolahku:controller-excel-function"
   },
+  "sim-lpu:try::dbTransaction": {
+    "body": [
+      "DB::beginTransaction();",
+      "try {",
+      "    ${1}",
+      "    DB::commit();",
+      "    ",
+      "    return response()->json([",
+      "        'status' => 'SUCCESS',",
+      "        'message' => '',",
+      "        'data' => [] ",
+      "    ]);",
+      "} catch (\\Throwable \\$th) {",
+      "    DB::rollBack();",
+      "    return response()->json([",
+      "        'status' => 'ERROR',",
+      "        'message' => 'Gagal kesalahan system: ' . \\$th->getMessage(),",
+      "    ], 500);",
+      "}"
+    ],
+    "prefix": "sim-lpu:try::dbTransaction"
+  },
   "simlpu:user-log": {
     "body": [
       "\\App\\Models\\UserLog::log(",
